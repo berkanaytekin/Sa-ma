@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Fraunces", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Measured palette swatches from ffmpeg pixel sampling */
+  --color-sw-warm-hearth-s: #2B130A;
+  --color-sw-warm-hearth-m: #5C3723;
+  --color-sw-warm-hearth-h: #8E857F;
+
+  --color-sw-warm-port-s: #23150A;
+  --color-sw-warm-port-m: #6F4626;
+  --color-sw-warm-port-h: #CB8F58;
+
+  --color-sw-warm-lamp-s: #27180D;
+  --color-sw-warm-lamp-m: #74532D;
+  --color-sw-warm-lamp-h: #C4A56D;
+
+  --color-sw-warm-fog-s: #261B12;
+  --color-sw-warm-fog-m: #614934;
+  --color-sw-warm-fog-h: #A98C71;
+
+  --color-sw-warm-neut-s: #2F1C15;
+  --color-sw-warm-neut-m: #655144;
+  --color-sw-warm-neut-h: #AB9987;
+
+  --color-sw-cold-int-s: #0F1011;
+  --color-sw-cold-int-m: #5A524A;
+  --color-sw-cold-int-h: #9E968A;
+
+  --color-sw-cold-night-s: #12161C;
+  --color-sw-cold-night-m: #3A4C58;
+  --color-sw-cold-night-h: #95A4A9;
+
+  --color-sw-cold-snow-s: #1A1E2B;
+  --color-sw-cold-snow-m: #484F67;
+  --color-sw-cold-snow-h: #88848A;
+
+  --color-sw-cold-moon-s: #080504;
+  --color-sw-cold-moon-m: #5A5657;
+  --color-sw-cold-moon-h: #8C9196;
+
+  --color-sw-cold-day-s: #272D35;
+  --color-sw-cold-day-m: #505764;
+  --color-sw-cold-day-h: #8C96A6;
+
+  --color-sw-dawn-s: #140E0D;
+  --color-sw-dawn-m: #685760;
+  --color-sw-dawn-h: #C2A9B0;
+
+  --color-sw-shock-s: #000D0B;
+  --color-sw-shock-m: #0C5044;
+  --color-sw-shock-h: #18181B;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3 {
+    text-wrap: balance;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "2.5D Animasyon Skill Rehberi",
+  "description": "İki referans videodan tersine mühendislikle çıkarılan 2.5D hibrit animasyon üretim metodolojisi, teknik analiz ve yeniden kullanılabilir SKILL.md rehberi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
